@@ -1,36 +1,36 @@
 {
  "part1_paris4": {
-  "boxes": 2058,
-  "segments": 51,
+  "boxes": 2092,
   "by_kind": {
    "letter": 1436,
    "unread letter": 397,
    "interline gap": 104,
-   "line": 89,
+   "line": 123,
    "gutter": 28,
    "column": 4
   },
+  "by_specimen": {
+   "PHerc. Paris 4 (Scroll 1)": 2092
+  },
+  "segments": 51,
   "letters_read": 1436,
   "letters_read_clean": 1334,
   "with_box3d": 1604,
-  "tighten": {
-   "tightened": 1444,
-   "already tight: unchanged": 164,
-   "not tightened: frame corrected, drawn box kept": 159,
-   "not a letter box: unchanged": 133,
-   "not tightened: no ink support": 74
-  },
-  "vetting": {
-   "review_reading": 196,
-   "low_ink": 159,
-   "ink_outside": 132,
-   "no_map": 104,
-   "off_map": 1
-  },
-  "boundary_basis": {
-   "ink-supported (human ink label)": 1608,
-   "inferred (no or sparse human ink label under the box)": 233,
-   "structural": 133
+  "flagged_any": 1242,
+  "flags": {
+   "off_baseline": 1037,
+   "angle_vs_line": 158,
+   "aspect": 138,
+   "too_large": 132,
+   "height_vs_line": 77,
+   "duplicate": 63,
+   "overlap": 62,
+   "overlap_review": 40,
+   "provenance_uncertain": 28,
+   "shape_misfit": 24,
+   "too_small": 7,
+   "class_aspect_outlier": 6,
+   "no_letter_inside": 1
   },
   "clean_read_by_letter": {
    "Ο": 197,
@@ -58,54 +58,36 @@
    "Ζ": 2
   },
   "letters_with_50_clean": 10,
-  "reader_review": {
-   "read_checked_train": 1019,
-   "review_reading_train": 149,
-   "read_checked_test": 271,
-   "review_reading_test": 87
-  },
-  "median_height_mm": {
-   "PHerc. Paris 4 (Scroll 1)": {
-    "before": 4.19,
-    "after": 3.7,
-    "n": 1608
-   }
-  },
-  "herculabels_check": {
-   "check_problems": 0,
-   "first_problems": [],
-   "query_letters_rows": 1873,
-   "query_letters_error": null,
-   "rows": 1873
-  }
+  "derived_line_boxes": 34,
+  "human_line_boxes": 89
  },
  "part2_other_papyri": {
   "boxes": 201,
-  "segments": 8,
   "by_kind": {
    "letter": 153,
    "unread letter": 47,
    "gutter": 1
   },
+  "by_specimen": {
+   "Fragment 2 (PHerc. Paris 2 Fr 143)": 97,
+   "PHerc. 172 (Scroll 5)": 54,
+   "Fragment 1 (PHerc. Paris 2 Fr 47)": 30,
+   "Fragment 3 (PHerc. Paris 1 Fr 34)": 20
+  },
+  "segments": 8,
   "letters_read": 153,
   "letters_read_clean": 151,
   "with_box3d": 0,
-  "tighten": {
-   "not tightened: no ink support": 149,
-   "tightened": 48,
-   "already tight: unchanged": 3,
-   "not a letter box: unchanged": 1
-  },
-  "vetting": {
-   "no_map": 148,
-   "low_ink": 2,
-   "ink_outside": 2,
-   "review_reading": 2
-  },
-  "boundary_basis": {
-   "inferred (no or sparse human ink label under the box)": 149,
-   "ink-supported (human ink label)": 51,
-   "structural": 1
+  "flagged_any": 15,
+  "flags": {
+   "off_baseline": 5,
+   "overlap_review": 4,
+   "aspect": 4,
+   "angle_vs_line": 3,
+   "too_large": 2,
+   "provenance_uncertain": 1,
+   "height_vs_line": 1,
+   "class_aspect_outlier": 1
   },
   "clean_read_by_letter": {
    "Α": 19,
@@ -131,25 +113,7 @@
    "Ξ": 1
   },
   "letters_with_50_clean": 0,
-  "reader_review": {
-   "read_checked_train": 41,
-   "review_reading_train": 2,
-   "read_checked_test": 0,
-   "review_reading_test": 0
-  },
-  "median_height_mm": {
-   "PHerc. 172 (Scroll 5)": {
-    "before": 3.83,
-    "after": 3.38,
-    "n": 51
-   }
-  },
-  "herculabels_check": {
-   "check_problems": 0,
-   "first_problems": [],
-   "query_letters_rows": 200,
-   "query_letters_error": null,
-   "rows": 200
-  }
+  "derived_line_boxes": 0,
+  "human_line_boxes": 0
  }
 }

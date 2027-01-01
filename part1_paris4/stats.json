@@ -1,15 +1,15 @@
 {
- "boxes": 2058,
+ "boxes": 2092,
  "by_kind": {
   "letter": 1436,
   "unread letter": 397,
   "interline gap": 104,
-  "line": 89,
+  "line": 123,
   "gutter": 28,
   "column": 4
  },
  "by_specimen": {
-  "PHerc. Paris 4 (Scroll 1)": 2006
+  "PHerc. Paris 4 (Scroll 1)": 2092
  },
  "segments": 51,
  "letters_read": 1436,
@@ -56,5 +56,7 @@
   "Β": 3,
   "Ζ": 2
  },
- "letters_with_50_clean": 10
+ "letters_with_50_clean": 10,
+ "derived_line_boxes": 34,
+ "human_line_boxes": 89
 }

@@ -6,10 +6,10 @@
   "gutter": 1
  },
  "by_specimen": {
-  "Fragment 1 (PHerc. Paris 2 Fr 47)": 30,
   "Fragment 2 (PHerc. Paris 2 Fr 143)": 97,
-  "Fragment 3 (PHerc. Paris 1 Fr 34)": 20,
-  "PHerc. 172 (Scroll 5)": 54
+  "PHerc. 172 (Scroll 5)": 54,
+  "Fragment 1 (PHerc. Paris 2 Fr 47)": 30,
+  "Fragment 3 (PHerc. Paris 1 Fr 34)": 20
  },
  "segments": 8,
  "letters_read": 153,
@@ -49,5 +49,7 @@
   "Φ": 1,
   "Ξ": 1
  },
- "letters_with_50_clean": 0
+ "letters_with_50_clean": 0,
+ "derived_line_boxes": 0,
+ "human_line_boxes": 0
 }

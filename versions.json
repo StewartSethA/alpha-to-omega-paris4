@@ -49,7 +49,46 @@
     "part2_other_papyri/segments.tsv": "687b1c86114f0dec4f089c46345d828f3c62ee03cf5800fe337ee1dcc6f4681b",
     "part2_other_papyri/stats.json": "0d95571adc1e7edbff5044e9c5b9e72cbbba356ab104ab7dea015a738d640fd7",
     "stats.json": "e8b43d4837de35348f1f6bd927f165b39c040362b6b8d449147b900c68a40099",
-    "catalogue.json": "951f78089964b515f19769af1a48ab01197e80b5962ec80cddb3722bd93fbe84"
+    "catalogue.json": "951f78089964b515f19769af1a48ab01197e80b5962ec80cddb3722bd93fbe84",
+    "versions/2027.01.01.1/data/part1_paris4.parquet": "bc9ef27555090ce02c5e224049be563df7a3109f28020cd047dc515aa21b40f5",
+    "versions/2027.01.01.1/data/part2_other_papyri.parquet": "206d32786a2c3c9a15541a5380b1f41b80e0b2445738741c2a634e5829f0a880"
+   }
+  },
+  {
+   "release": "2027.01.01.2",
+   "date": "2027-01-01",
+   "code_commit": "b39dd699e",
+   "who": "the dataset maintainer, with an AI agent (Claude)",
+   "changes": [
+    "34 line boxes added, line boxes derived from the spans between human interline boxes (evidence 'derived', made_by 'derived_from_interlines'; not human-drawn); a human line box that already covers a span (IoU > 0.5) is kept instead",
+    "stats, segments.tsv, catalogue.json updated; the 2027.01.01.1 data files kept under versions/2027.01.01.1/"
+   ],
+   "files": {
+    "data/part1_paris4.parquet": "b7022e1b552fcd95eafcbb016726c2a3b63992ee891778d3c38854bc5ceb8586",
+    "data/part1_paris4.surface.parquet": "fe8586af1d90f6a9ec7119316d20d01932c2e0c95c74bb96007858a420bb35ff",
+    "data/part2_other_papyri.parquet": "73c3e4d17fbf2e4c1d1c66c3eefa14f788ed508efb6aa2f10294850cb62370b1",
+    "part1_paris4/boxes.coco.json": "ad5d610d84898c110b9e6ca060ca4ee0d94e1f72d045f438373feb8a0a050537",
+    "part1_paris4/boxes.csv": "1ce86ece57172e8c473d2fee25799cfc395ad0a18b7df7881cf185e6e968dca3",
+    "part1_paris4/boxes.jsonl": "a3c999b22ce5de314c1451ac92c4cae0c3eea6a175c964084db42e1dd9fdeaec",
+    "part1_paris4/duplicates.jsonl": "3e87caccfde8b23c5d41d27e9642ec46599b8c144da96e979fc44cc59522a3e1",
+    "part1_paris4/letters.herculabels.parquet": "5bd709d910dac7939f659479e1a3568051fbc970614c7cf68aa65441abd5b2da",
+    "part1_paris4/nonink.herculabels.parquet": "8d189452bad1596edfcd4ca91d595128c58b6c43fcc9963789b5153ee1e007c2",
+    "part1_paris4/proposals.jsonl": "3775c8ee692775a698268dd80c0b7e6f533e7d0b8d4aab6087908577cb42d750",
+    "part1_paris4/rejected.jsonl": "21aa8abb77c60036f3690db3016a845b080af2468b1fd6a0b37d0460824db0d0",
+    "part1_paris4/segments.tsv": "ae83d6ab0aa856855f01003b7aea3f78a7bc76532d787d0948023815b300104b",
+    "part1_paris4/stats.json": "1c878d1ca996a4ef8252eeb1a81bfb88aea4101dc803b5b2b2d2173c19ff6309",
+    "part2_other_papyri/boxes.coco.json": "340f3b583bd8f97789279073e0845bb16a9c1d76c2281e63334b9320b351bb27",
+    "part2_other_papyri/boxes.csv": "ca8133069ea572af61b72d5ef3774443208d8014ffc3f5ed534e11d8583e093d",
+    "part2_other_papyri/boxes.jsonl": "edfd3935e580dc0d60d8630c2b93c3e637e439239359fd3744319db59a49503b",
+    "part2_other_papyri/duplicates.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "part2_other_papyri/letters.herculabels.parquet": "3a9490b49a20e2078c2b3a4123c005b297a2a659eed33f63bf32041b45da0afa",
+    "part2_other_papyri/nonink.herculabels.parquet": "0e6d5036599b072c9bb18861d299673f51eababe7bbcec317559ebad5fb088cc",
+    "part2_other_papyri/proposals.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "part2_other_papyri/rejected.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "part2_other_papyri/segments.tsv": "758eb09303aafe331aa35a5dc57e4c790b979e975e5392f3eb90afcb39c27f29",
+    "part2_other_papyri/stats.json": "b0f4ead3cb52b9d6ad6d8a2867d0074cae0ec7b7d7865a5fe681753762e03d02",
+    "stats.json": "7066fa2dfd9fc8c1afa73330f4dbbd60ccd98eab3f70565f61e2ab07201a8bfb",
+    "catalogue.json": "0bb360076e5193cf336078d8f52e432e311b4498cfd4cfec895935779094fea5"
    }
   }
  ],
@@ -62993,6 +63032,584 @@
      "changed": [
       "geometry",
       "provenance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2101,
+   "part": "part1_paris4",
+   "segment": "20230522152820",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2102,
+   "part": "part1_paris4",
+   "segment": "20230522181603",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2103,
+   "part": "part1_paris4",
+   "segment": "20230522181603",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2104,
+   "part": "part1_paris4",
+   "segment": "20230522181603",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2105,
+   "part": "part1_paris4",
+   "segment": "20230522181603",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2106,
+   "part": "part1_paris4",
+   "segment": "20230531121653",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2107,
+   "part": "part1_paris4",
+   "segment": "20230531193658",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2108,
+   "part": "part1_paris4",
+   "segment": "20230531211425",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2109,
+   "part": "part1_paris4",
+   "segment": "20230531211425",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2110,
+   "part": "part1_paris4",
+   "segment": "20230606222610",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2111,
+   "part": "part1_paris4",
+   "segment": "20230701020044",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2112,
+   "part": "part1_paris4",
+   "segment": "20230701020044",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2113,
+   "part": "part1_paris4",
+   "segment": "20230701020044",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2114,
+   "part": "part1_paris4",
+   "segment": "20230702185753",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2115,
+   "part": "part1_paris4",
+   "segment": "20230702185753",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2116,
+   "part": "part1_paris4",
+   "segment": "20230702185753",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2117,
+   "part": "part1_paris4",
+   "segment": "20230702185753",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2118,
+   "part": "part1_paris4",
+   "segment": "20230820203112",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2119,
+   "part": "part1_paris4",
+   "segment": "20230827161847",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2120,
+   "part": "part1_paris4",
+   "segment": "20230827161847",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2121,
+   "part": "part1_paris4",
+   "segment": "20230827161847",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2122,
+   "part": "part1_paris4",
+   "segment": "20230827161847",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2123,
+   "part": "part1_paris4",
+   "segment": "20230902141231",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2124,
+   "part": "part1_paris4",
+   "segment": "20231012184423",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2125,
+   "part": "part1_paris4",
+   "segment": "20231221180251",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2126,
+   "part": "part1_paris4",
+   "segment": "20231221180251",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2127,
+   "part": "part1_paris4",
+   "segment": "20231221180251",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2128,
+   "part": "part1_paris4",
+   "segment": "20231221180251",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2129,
+   "part": "part1_paris4",
+   "segment": "20231221180251",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2130,
+   "part": "part1_paris4",
+   "segment": "20231221180251",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2131,
+   "part": "part1_paris4",
+   "segment": "20231221180251",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2132,
+   "part": "part1_paris4",
+   "segment": "20231221180251",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2133,
+   "part": "part1_paris4",
+   "segment": "20231221180251",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2134,
+   "part": "part1_paris4",
+   "segment": "20231221180251",
+   "versions": [
+    {
+     "version": 1,
+     "release": "2027.01.01.2",
+     "date": "2027-01-01",
+     "who": "the dataset maintainer, with an AI agent (Claude)",
+     "code_commit": "b39dd699e",
+     "changed": [
+      "first published: line boxes derived from the spans between human interline boxes"
      ]
     }
    ]

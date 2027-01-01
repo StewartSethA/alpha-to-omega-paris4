@@ -1,22 +1,22 @@
 # From Alpha to Omega: Letter Boxes for PHerc. Paris 4
 
-Release **2027.01.01.1** (changelog below).
+Release **2027.01.01.2** (changelog below).
 
-![Five fully boxed lines of PHerc. Paris 4](docs/img/paris4_20230929220924.jpg)
-*PHerc. Paris 4, segment 20230929220924 (turned upright): five text lines in which every letter of the human ink label is boxed. Yellow: letter boxes with a letter class assigned (shown above the box); light blue: no letter class assigned; blue panes: text lines; green: gaps between lines; orange: the column; magenta: the gutter. Red: the human ink label, on the segment's surface render.*
+![Four fully boxed lines of PHerc. Paris 4](docs/img/paris4_20230929220924.jpg)
+*PHerc. Paris 4, segment 20230929220924 (rotated so the text lines are horizontal; 3000 px wide, 62.3 mm by 29.0 mm of papyrus): four text lines in which every letter of the human ink label is boxed. Yellow: letter boxes with a letter class assigned (shown above the box); light blue: no letter class assigned; blue panes: text lines (filled); green outlines: gaps between lines. Red: the human ink label, on the segment's surface render.*
 
 > This is an initial release. It does not constitute an exhaustive labeling of the segments involved, for multiple reasons: we cannot see letters where ink detection is too weak, we cannot identify letters decisively where the ink is too ambiguous, and not all legible ink has been labeled yet; updates to ink labels and machine predictions may also reveal additional letters not yet covered. There may be errors, such as wrong letter assignments, occasional stray or erroneous annotations, or improper letter isolation. Some boxes are inferred from underlying ink predictions and page structure rather than from existing ink labels: their `boundary_basis` is 'inferred' (252 PHerc. Paris 4 and 149 fragment / PHerc. 172 letter boxes). Line and other structural annotations are not exhaustive either, even where letter boxes are present. Nothing in the dataset is advanced as a papyrological or expert reading, and community contributions, expansions and corrections are welcome.
 
 ![Line, interline, column and gutter boxes on PHerc. Paris 4](docs/img/paris4_structure_20230929220924.jpg)
-*The page structure of the same passage: text lines (blue), gaps between lines (green), the column (orange) and the gutter (magenta), letter boxes on top. Both views were chosen automatically as the windows where every text line in frame is boxed (letter boxes cover at least 95 % of the human ink, line boxes too) and the gaps between the lines are boxed.*
+*The page structure of the same passage, same frame: text lines (blue panes), gaps between lines (green panes), letter boxes on top. Both views show the same frame, cut to the lines, after rotating the render, the ink label and all boxes together; the passage was chosen automatically as a window where every text line in frame is boxed (letter boxes cover at least 95 % of the human ink, line boxes too) and the gaps between the lines are boxed.*
 
 ## What it is
 
-**2,033 letter boxes drawn by the annotator, some of them proposed automatically (template search) and approved and labelled by the annotator: 1,589 (78 %) with a letter class assigned, 444 unassigned**, on public Vesuvius Challenge segments of PHerc. Paris 4 (Scroll 1), the three Paris fragments and PHerc. 172 (Scroll 5), plus **226 structure boxes**: 89 lines, 104 interlines, 4 columns and 29 gutters. Structure boxes are useful as negative-ink regions when masked by positive ink labels, since not every region is truly rectangular, given the irregularity of some textual structures and line wander. Letter boxes are tightened to the ink, and 1,604 Scroll 1 letter boxes also come with their curved footprint in the CT (surface points and normals under the box).
+**2,033 letter boxes drawn by the annotator, some of them proposed automatically (template search) and approved and labelled by the annotator: 1,589 (78 %) with a letter class assigned, 444 unassigned**, on public Vesuvius Challenge segments of PHerc. Paris 4 (Scroll 1), the three Paris fragments and PHerc. 172 (Scroll 5), plus **260 structure boxes**: 123 lines (89 drawn by the annotator, 34 derived: line boxes derived from the spans between human interline boxes), 104 interlines, 4 columns and 29 gutters. Structure boxes are useful as negative-ink regions when masked by positive ink labels, since not every region is truly rectangular, given the irregularity of some textual structures and line wander. Letter boxes are tightened to the ink, and 1,604 Scroll 1 letter boxes also come with their curved footprint in the CT (surface points and normals under the box).
 
 | | Segments | Letter boxes | class assigned | unassigned | Structure boxes |
 |---|---:|---:|---:|---:|---:|
-| PHerc. Paris 4 (Scroll 1) | 51 | 1,833 | 1,436 | 397 | 225 |
+| PHerc. Paris 4 (Scroll 1) | 51 | 1,833 | 1,436 | 397 | 259 |
 | Fragments 1-3, PHerc. 172 (Scroll 5) | 8 | 200 | 153 | 47 | 1 |
 
 The first public letter boxes on PHerc. Paris 4 and the Paris fragments (HercuLabels 2027.01.01.1 has none there). On PHerc. 172 they add to HercuLabels' 1,038 named letters, which lie on a different unwrapped surface (max-unroll-20261230-vctomo) than the five 2024 segments used here; whether any coincide in the CT is not yet checked.
@@ -52,11 +52,15 @@ one proposed automatically by template search that the annotator approved and la
 categories and row counts, the ink label under the boxes and the models behind it, 3-D prize status, cross-validation fold, the structure boxes
 that vouch for blank papyrus, licence (SPDX) and quality flags.
 
+Line boxes derived from the spans between human interline boxes (`evidence` = `derived`, `made_by` = `derived_from_interlines`; the two interline ids are in `made_by_basis`) are not human-drawn.
+
 Every record keeps its `id` and carries a `version`. The version goes up when its drawing, its letter class, its 3-D geometry or what is said about
 its provenance changes. Nothing is deleted: earlier versions stay under `versions/<release>/`, and `versions.json` lists every release (date, who,
 code commit, what changed, the sha256 of every file it reads), every record's versions with what changed, and the records withdrawn with the reason.
 
 ## Changelog
+
+- **2027.01.01.2**: 34 line boxes added, line boxes derived from the spans between human interline boxes (`evidence` = `derived`, `made_by` = `derived_from_interlines`, `made_by_basis` names the two interline ids; they are not human-drawn); where a human line box already covers the span (IoU > 0.5) the human box is kept. A derived line whose span holds no letter-box centre although the segment has letters carries the flag `no_letter_inside` and is not clean.
 
 - **2027.01.01.1**: letter classes taken from the labeller's current records (114 boxes gained a class); 25 boxes withdrawn in the labeller as
   duplicates replaced by the copies kept there; 7 records withdrawn (listed in `versions.json`); the 3-D letter is now the curved footprint under the

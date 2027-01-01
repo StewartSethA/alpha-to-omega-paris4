@@ -1,10 +1,11 @@
 {
  "title": "From Alpha to Omega: Letter Boxes for PHerc. Paris 4",
- "release": "2027.01.01.1",
+ "release": "2027.01.01.2",
  "format": "alpha-omega-1 (HercuLabels letter schema in letters.herculabels.parquet)",
  "evidence_categories": {
   "annotator_box": "a box the annotator placed in the project's labeller: drawn by hand, or proposed automatically (template search) and approved and labelled by the annotator",
-  "detector_box_approved": "a box proposed by a letter detector and accepted by the annotator in the labeller (not in this release's ground truth files)"
+  "detector_box_approved": "a box proposed by a letter detector and accepted by the annotator in the labeller (not in this release's ground truth files)",
+  "derived": "a box computed from human boxes, not drawn by a person: line boxes derived from the spans between human interline boxes (made_by derived_from_interlines; made_by_basis names the two interline ids)"
  },
  "made_by_values": {
   "draw": "drawn by hand in the labeller",
@@ -17,7 +18,8 @@
   "confirm": "the proposal-confirm page",
   "import": "an offline labels file",
   "undo": "an undo / redo",
-  "script": "a script"
+  "script": "a script",
+  "derived_from_interlines": "line boxes derived from the spans between human interline boxes (not human-drawn)"
  },
  "zones": [
   {
@@ -74,7 +76,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230522152820",
@@ -87,19 +90,23 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 15
+    "annotator_box": 15,
+    "derived": 1
    },
    "made_by": {
-    "legacy_unrecorded": 15
+    "legacy_unrecorded": 15,
+    "derived_from_interlines": 1
    },
    "made_by_inferred": {},
    "rows": {
     "unread letter": 11,
     "interline gap": 2,
-    "letter": 2
+    "letter": 2,
+    "line": 1
    },
    "letters_with_class": 2,
    "clean_letters_with_class": 2,
@@ -108,7 +115,8 @@
     "interline gap": 2
    },
    "structure_boxes": {
-    "interline gap": 2
+    "interline gap": 2,
+    "line": 1
    },
    "flags": {
     "multiple_overlap": 0,
@@ -130,7 +138,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 1
   },
   {
    "id": "alpha-omega-part1_paris4-20230522181603",
@@ -143,21 +152,24 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 45
+    "annotator_box": 45,
+    "derived": 4
    },
    "made_by": {
-    "legacy_unrecorded": 45
+    "legacy_unrecorded": 45,
+    "derived_from_interlines": 4
    },
    "made_by_inferred": {},
    "rows": {
     "letter": 28,
     "unread letter": 10,
     "interline gap": 5,
-    "gutter": 1,
-    "line": 1
+    "line": 5,
+    "gutter": 1
    },
    "letters_with_class": 28,
    "clean_letters_with_class": 28,
@@ -168,8 +180,8 @@
    },
    "structure_boxes": {
     "interline gap": 5,
-    "gutter": 1,
-    "line": 1
+    "line": 5,
+    "gutter": 1
    },
    "flags": {
     "multiple_overlap": 0,
@@ -190,7 +202,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 4
   },
   {
    "id": "alpha-omega-part1_paris4-20230522215721",
@@ -247,7 +260,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230530164535",
@@ -304,7 +318,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230530172803",
@@ -361,7 +376,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230530212931",
@@ -418,7 +434,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230531121653",
@@ -431,19 +448,23 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 11
+    "annotator_box": 11,
+    "derived": 1
    },
    "made_by": {
-    "legacy_unrecorded": 11
+    "legacy_unrecorded": 11,
+    "derived_from_interlines": 1
    },
    "made_by_inferred": {},
    "rows": {
     "unread letter": 8,
     "interline gap": 2,
-    "letter": 1
+    "letter": 1,
+    "line": 1
    },
    "letters_with_class": 1,
    "clean_letters_with_class": 1,
@@ -452,7 +473,8 @@
     "interline gap": 2
    },
    "structure_boxes": {
-    "interline gap": 2
+    "interline gap": 2,
+    "line": 1
    },
    "flags": {
     "multiple_overlap": 0,
@@ -473,7 +495,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 1
   },
   {
    "id": "alpha-omega-part1_paris4-20230531193658",
@@ -486,19 +509,23 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 16
+    "annotator_box": 16,
+    "derived": 1
    },
    "made_by": {
-    "legacy_unrecorded": 16
+    "legacy_unrecorded": 16,
+    "derived_from_interlines": 1
    },
    "made_by_inferred": {},
    "rows": {
     "letter": 11,
     "unread letter": 3,
-    "interline gap": 2
+    "interline gap": 2,
+    "line": 1
    },
    "letters_with_class": 11,
    "clean_letters_with_class": 11,
@@ -507,7 +534,8 @@
     "interline gap": 2
    },
    "structure_boxes": {
-    "interline gap": 2
+    "interline gap": 2,
+    "line": 1
    },
    "flags": {
     "multiple_overlap": 0,
@@ -528,7 +556,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 1
   },
   {
    "id": "alpha-omega-part1_paris4-20230531211425",
@@ -541,19 +570,23 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 25
+    "annotator_box": 25,
+    "derived": 2
    },
    "made_by": {
-    "legacy_unrecorded": 25
+    "legacy_unrecorded": 25,
+    "derived_from_interlines": 2
    },
    "made_by_inferred": {},
    "rows": {
     "unread letter": 15,
     "letter": 7,
-    "interline gap": 3
+    "interline gap": 3,
+    "line": 2
    },
    "letters_with_class": 7,
    "clean_letters_with_class": 7,
@@ -562,7 +595,8 @@
     "interline gap": 3
    },
    "structure_boxes": {
-    "interline gap": 3
+    "interline gap": 3,
+    "line": 2
    },
    "flags": {
     "multiple_overlap": 0,
@@ -584,7 +618,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 2
   },
   {
    "id": "alpha-omega-part1_paris4-20230601193301",
@@ -634,7 +669,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230601204340",
@@ -687,7 +723,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230606222610",
@@ -700,20 +737,23 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 8
+    "annotator_box": 8,
+    "derived": 1
    },
    "made_by": {
-    "legacy_unrecorded": 8
+    "legacy_unrecorded": 8,
+    "derived_from_interlines": 1
    },
    "made_by_inferred": {},
    "rows": {
     "unread letter": 4,
     "interline gap": 2,
-    "letter": 1,
-    "line": 1
+    "line": 2,
+    "letter": 1
    },
    "letters_with_class": 1,
    "clean_letters_with_class": 1,
@@ -723,7 +763,7 @@
    },
    "structure_boxes": {
     "interline gap": 2,
-    "line": 1
+    "line": 2
    },
    "flags": {
     "multiple_overlap": 0,
@@ -744,7 +784,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 1
   },
   {
    "id": "alpha-omega-part1_paris4-20230611014200",
@@ -793,7 +834,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230620230617",
@@ -850,7 +892,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230620230619",
@@ -907,7 +950,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230701020044",
@@ -920,19 +964,23 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 48
+    "annotator_box": 48,
+    "derived": 3
    },
    "made_by": {
-    "legacy_unrecorded": 48
+    "legacy_unrecorded": 48,
+    "derived_from_interlines": 3
    },
    "made_by_inferred": {},
    "rows": {
     "letter": 35,
     "unread letter": 8,
-    "interline gap": 5
+    "interline gap": 5,
+    "line": 3
    },
    "letters_with_class": 35,
    "clean_letters_with_class": 35,
@@ -941,7 +989,8 @@
     "interline gap": 5
    },
    "structure_boxes": {
-    "interline gap": 5
+    "interline gap": 5,
+    "line": 3
    },
    "flags": {
     "multiple_overlap": 0,
@@ -962,7 +1011,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 3
   },
   {
    "id": "alpha-omega-part1_paris4-20230702185752",
@@ -1012,7 +1062,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230702185753",
@@ -1025,20 +1076,23 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 302
+    "annotator_box": 302,
+    "derived": 4
    },
    "made_by": {
-    "legacy_unrecorded": 302
+    "legacy_unrecorded": 302,
+    "derived_from_interlines": 4
    },
    "made_by_inferred": {},
    "rows": {
     "letter": 231,
     "unread letter": 35,
-    "interline gap": 18,
-    "line": 18
+    "line": 22,
+    "interline gap": 18
    },
    "letters_with_class": 231,
    "clean_letters_with_class": 221,
@@ -1047,8 +1101,8 @@
     "interline gap": 18
    },
    "structure_boxes": {
-    "interline gap": 18,
-    "line": 18
+    "line": 22,
+    "interline gap": 18
    },
    "flags": {
     "multiple_overlap": 0,
@@ -1070,7 +1124,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 4
   },
   {
    "id": "alpha-omega-part1_paris4-20230820203112",
@@ -1083,20 +1138,23 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 15
+    "annotator_box": 15,
+    "derived": 1
    },
    "made_by": {
-    "legacy_unrecorded": 15
+    "legacy_unrecorded": 15,
+    "derived_from_interlines": 1
    },
    "made_by_inferred": {},
    "rows": {
     "unread letter": 6,
     "letter": 4,
     "interline gap": 3,
-    "line": 2
+    "line": 3
    },
    "letters_with_class": 4,
    "clean_letters_with_class": 3,
@@ -1106,7 +1164,7 @@
    },
    "structure_boxes": {
     "interline gap": 3,
-    "line": 2
+    "line": 3
    },
    "flags": {
     "multiple_overlap": 0,
@@ -1127,7 +1185,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 1
   },
   {
    "id": "alpha-omega-part1_paris4-20230826170124",
@@ -1177,7 +1236,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230827161847",
@@ -1190,20 +1250,23 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 48
+    "annotator_box": 48,
+    "derived": 4
    },
    "made_by": {
-    "legacy_unrecorded": 48
+    "legacy_unrecorded": 48,
+    "derived_from_interlines": 4
    },
    "made_by_inferred": {},
    "rows": {
     "letter": 31,
+    "line": 8,
     "interline gap": 7,
-    "unread letter": 6,
-    "line": 4
+    "unread letter": 6
    },
    "letters_with_class": 31,
    "clean_letters_with_class": 31,
@@ -1212,8 +1275,8 @@
     "interline gap": 7
    },
    "structure_boxes": {
-    "interline gap": 7,
-    "line": 4
+    "line": 8,
+    "interline gap": 7
    },
    "flags": {
     "multiple_overlap": 0,
@@ -1234,7 +1297,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 4
   },
   {
    "id": "alpha-omega-part1_paris4-20230901184804",
@@ -1283,7 +1347,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230902141231",
@@ -1296,19 +1361,22 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 23
+    "annotator_box": 23,
+    "derived": 1
    },
    "made_by": {
-    "legacy_unrecorded": 23
+    "legacy_unrecorded": 23,
+    "derived_from_interlines": 1
    },
    "made_by_inferred": {},
    "rows": {
     "unread letter": 13,
     "interline gap": 5,
-    "line": 3,
+    "line": 4,
     "letter": 2
    },
    "letters_with_class": 2,
@@ -1319,7 +1387,7 @@
    },
    "structure_boxes": {
     "interline gap": 5,
-    "line": 3
+    "line": 4
    },
    "flags": {
     "multiple_overlap": 0,
@@ -1341,7 +1409,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 1
   },
   {
    "id": "alpha-omega-part1_paris4-20230903193206",
@@ -1392,7 +1461,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230904020426",
@@ -1445,7 +1515,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230904135535",
@@ -1496,7 +1567,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230905134255",
@@ -1547,7 +1619,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230909121925",
@@ -1596,7 +1669,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230925090314",
@@ -1648,7 +1722,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230926164631",
@@ -1698,7 +1773,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230929220924",
@@ -1760,7 +1836,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20230929220926",
@@ -1816,7 +1893,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231001164029",
@@ -1865,7 +1943,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231004222109",
@@ -1916,7 +1995,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231005123333",
@@ -1966,7 +2046,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231005123336",
@@ -2017,7 +2098,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231007101615",
@@ -2075,7 +2157,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231007101619",
@@ -2126,7 +2209,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231012085431",
@@ -2175,7 +2259,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231012173610",
@@ -2226,7 +2311,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231012184420",
@@ -2277,7 +2363,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231012184421",
@@ -2328,7 +2415,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231012184423",
@@ -2341,18 +2429,21 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 194
+    "annotator_box": 194,
+    "derived": 1
    },
    "made_by": {
-    "legacy_unrecorded": 194
+    "legacy_unrecorded": 194,
+    "derived_from_interlines": 1
    },
    "made_by_inferred": {},
    "rows": {
     "letter": 141,
-    "line": 20,
+    "line": 21,
     "unread letter": 18,
     "interline gap": 12,
     "gutter": 2,
@@ -2366,7 +2457,7 @@
     "gutter": 2
    },
    "structure_boxes": {
-    "line": 20,
+    "line": 21,
     "interline gap": 12,
     "gutter": 2,
     "column": 1
@@ -2391,7 +2482,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 1
   },
   {
    "id": "alpha-omega-part1_paris4-20231016151002",
@@ -2442,7 +2534,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231022170900",
@@ -2492,7 +2585,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231022170901",
@@ -2543,7 +2637,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231031143850",
@@ -2593,7 +2688,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231106155350",
@@ -2643,7 +2739,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231106155351",
@@ -2694,7 +2791,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part1_paris4-20231221180251",
@@ -2707,19 +2805,23 @@
    "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
    "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
    "categories": [
-    "annotator_box"
+    "annotator_box",
+    "derived"
    ],
    "evidence_rows": {
-    "annotator_box": 184
+    "annotator_box": 184,
+    "derived": 10
    },
    "made_by": {
-    "legacy_unrecorded": 184
+    "legacy_unrecorded": 184,
+    "derived_from_interlines": 10
    },
    "made_by_inferred": {},
    "rows": {
     "letter": 105,
     "unread letter": 65,
     "interline gap": 11,
+    "line": 10,
     "gutter": 2,
     "column": 1
    },
@@ -2732,6 +2834,7 @@
    },
    "structure_boxes": {
     "interline gap": 11,
+    "line": 10,
     "gutter": 2,
     "column": 1
    },
@@ -2755,7 +2858,8 @@
    "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.2",
+   "derived_line_boxes": 10
   },
   {
    "id": "alpha-omega-part2_other_papyri-20240304161941",
@@ -2804,7 +2908,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part2_other_papyri-20241028121111",
@@ -2855,7 +2960,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part2_other_papyri-20241030152031",
@@ -2906,7 +3012,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part2_other_papyri-20241108120732",
@@ -2956,7 +3063,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part2_other_papyri-20241113090990",
@@ -3006,7 +3114,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part2_other_papyri-Frag1",
@@ -3056,7 +3165,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part2_other_papyri-Frag2",
@@ -3106,7 +3216,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   },
   {
    "id": "alpha-omega-part2_other_papyri-Frag3",
@@ -3156,7 +3267,8 @@
    "box3d": null,
    "licence_spdx": "CC-BY-NC-4.0",
    "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
-   "version": "2027.01.01.1"
+   "version": "2027.01.01.1",
+   "derived_line_boxes": 0
   }
  ]
 }
