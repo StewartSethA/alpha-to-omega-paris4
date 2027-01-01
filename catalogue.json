@@ -1,0 +1,3162 @@
+{
+ "title": "From Alpha to Omega: Letter Boxes for PHerc. Paris 4",
+ "release": "2027.01.01.1",
+ "format": "alpha-omega-1 (HercuLabels letter schema in letters.herculabels.parquet)",
+ "evidence_categories": {
+  "annotator_box": "a box the annotator placed in the project's labeller: drawn by hand, or proposed automatically (template search) and approved and labelled by the annotator",
+  "detector_box_approved": "a box proposed by a letter detector and accepted by the annotator in the labeller (not in this release's ground truth files)"
+ },
+ "made_by_values": {
+  "draw": "drawn by hand in the labeller",
+  "putative_hit": "proposed by template search, approved and labelled by the annotator",
+  "adopt": "a detector box accepted with one click",
+  "adopt_all": "detector boxes accepted together",
+  "legacy_unrecorded": "written before 2027-01-01, when the labeller did not record the channel",
+  "kindle": "the Kindle labeller",
+  "judge": "the judge page",
+  "confirm": "the proposal-confirm page",
+  "import": "an offline labels file",
+  "undo": "an undo / redo",
+  "script": "a script"
+ },
+ "zones": [
+  {
+   "id": "alpha-omega-part1_paris4-20230520175435",
+   "part": "part1_paris4",
+   "segment": "20230520175435",
+   "canvas": "20230520175435",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 20
+   },
+   "made_by": {
+    "legacy_unrecorded": 20
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 17,
+    "line": 2,
+    "interline gap": 1
+   },
+   "letters_with_class": 17,
+   "clean_letters_with_class": 17,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 1
+   },
+   "structure_boxes": {
+    "line": 2,
+    "interline gap": 1
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 17
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230522152820",
+   "part": "part1_paris4",
+   "segment": "20230522152820",
+   "canvas": "20230522152820",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 15
+   },
+   "made_by": {
+    "legacy_unrecorded": 15
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "unread letter": 11,
+    "interline gap": 2,
+    "letter": 2
+   },
+   "letters_with_class": 2,
+   "clean_letters_with_class": 2,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 2
+   },
+   "structure_boxes": {
+    "interline gap": 2
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 2
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 9,
+    "inferred (no or sparse human ink label under the box)": 4
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 3,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230522181603",
+   "part": "part1_paris4",
+   "segment": "20230522181603",
+   "canvas": "20230522181603",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 45
+   },
+   "made_by": {
+    "legacy_unrecorded": 45
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 28,
+    "unread letter": 10,
+    "interline gap": 5,
+    "gutter": 1,
+    "line": 1
+   },
+   "letters_with_class": 28,
+   "clean_letters_with_class": 28,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 5,
+    "gutter": 1
+   },
+   "structure_boxes": {
+    "interline gap": 5,
+    "gutter": 1,
+    "line": 1
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 38
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230522215721",
+   "part": "part1_paris4",
+   "segment": "20230522215721",
+   "canvas": "20230522215721",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 35
+   },
+   "made_by": {
+    "legacy_unrecorded": 35
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 24,
+    "interline gap": 5,
+    "line": 4,
+    "unread letter": 2
+   },
+   "letters_with_class": 24,
+   "clean_letters_with_class": 24,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 5
+   },
+   "structure_boxes": {
+    "interline gap": 5,
+    "line": 4
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 26
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 2,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230530164535",
+   "part": "part1_paris4",
+   "segment": "20230530164535",
+   "canvas": "20230530164535",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 5
+   },
+   "made_by": {
+    "legacy_unrecorded": 5
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "interline gap": 2,
+    "unread letter": 1,
+    "letter": 1,
+    "line": 1
+   },
+   "letters_with_class": 1,
+   "clean_letters_with_class": 1,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 2
+   },
+   "structure_boxes": {
+    "interline gap": 2,
+    "line": 1
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 2
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230530172803",
+   "part": "part1_paris4",
+   "segment": "20230530172803",
+   "canvas": "20230530172803",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 7
+   },
+   "made_by": {
+    "legacy_unrecorded": 7
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 3,
+    "interline gap": 2,
+    "unread letter": 1,
+    "line": 1
+   },
+   "letters_with_class": 3,
+   "clean_letters_with_class": 2,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 2
+   },
+   "structure_boxes": {
+    "interline gap": 2,
+    "line": 1
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 4
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230530212931",
+   "part": "part1_paris4",
+   "segment": "20230530212931",
+   "canvas": "20230530212931",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 9
+   },
+   "made_by": {
+    "legacy_unrecorded": 9
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 6,
+    "line": 2,
+    "interline gap": 1
+   },
+   "letters_with_class": 6,
+   "clean_letters_with_class": 5,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 1
+   },
+   "structure_boxes": {
+    "line": 2,
+    "interline gap": 1
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 1
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 5,
+    "inferred (no or sparse human ink label under the box)": 1
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230531121653",
+   "part": "part1_paris4",
+   "segment": "20230531121653",
+   "canvas": "20230531121653",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 11
+   },
+   "made_by": {
+    "legacy_unrecorded": 11
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "unread letter": 8,
+    "interline gap": 2,
+    "letter": 1
+   },
+   "letters_with_class": 1,
+   "clean_letters_with_class": 1,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 2
+   },
+   "structure_boxes": {
+    "interline gap": 2
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 9
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 3,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230531193658",
+   "part": "part1_paris4",
+   "segment": "20230531193658",
+   "canvas": "20230531193658",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 16
+   },
+   "made_by": {
+    "legacy_unrecorded": 16
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 11,
+    "unread letter": 3,
+    "interline gap": 2
+   },
+   "letters_with_class": 11,
+   "clean_letters_with_class": 11,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 2
+   },
+   "structure_boxes": {
+    "interline gap": 2
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 14
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230531211425",
+   "part": "part1_paris4",
+   "segment": "20230531211425",
+   "canvas": "20230531211425",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 25
+   },
+   "made_by": {
+    "legacy_unrecorded": 25
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "unread letter": 15,
+    "letter": 7,
+    "interline gap": 3
+   },
+   "letters_with_class": 7,
+   "clean_letters_with_class": 7,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 3
+   },
+   "structure_boxes": {
+    "interline gap": 3
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 17,
+    "inferred (no or sparse human ink label under the box)": 5
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230601193301",
+   "part": "part1_paris4",
+   "segment": "20230601193301",
+   "canvas": "20230601193301",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 3
+   },
+   "made_by": {
+    "legacy_unrecorded": 3
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 2,
+    "unread letter": 1
+   },
+   "letters_with_class": 2,
+   "clean_letters_with_class": 2,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 3
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 3,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230601204340",
+   "part": "part1_paris4",
+   "segment": "20230601204340",
+   "canvas": "20230601204340",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 6
+   },
+   "made_by": {
+    "legacy_unrecorded": 6
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "unread letter": 3,
+    "letter": 2,
+    "line": 1
+   },
+   "letters_with_class": 2,
+   "clean_letters_with_class": 2,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {
+    "line": 1
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 5
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 1,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230606222610",
+   "part": "part1_paris4",
+   "segment": "20230606222610",
+   "canvas": "20230606222610",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 8
+   },
+   "made_by": {
+    "legacy_unrecorded": 8
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "unread letter": 4,
+    "interline gap": 2,
+    "letter": 1,
+    "line": 1
+   },
+   "letters_with_class": 1,
+   "clean_letters_with_class": 1,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 2
+   },
+   "structure_boxes": {
+    "interline gap": 2,
+    "line": 1
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 5
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 3,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230611014200",
+   "part": "part1_paris4",
+   "segment": "20230611014200",
+   "canvas": "20230611014200",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 2
+   },
+   "made_by": {
+    "legacy_unrecorded": 2
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 2
+   },
+   "letters_with_class": 2,
+   "clean_letters_with_class": 2,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 2
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 3,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230620230617",
+   "part": "part1_paris4",
+   "segment": "20230620230617",
+   "canvas": "20230620230617",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 21
+   },
+   "made_by": {
+    "legacy_unrecorded": 21
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 10,
+    "unread letter": 7,
+    "interline gap": 2,
+    "line": 2
+   },
+   "letters_with_class": 10,
+   "clean_letters_with_class": 9,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 2
+   },
+   "structure_boxes": {
+    "interline gap": 2,
+    "line": 2
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 17
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 1,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230620230619",
+   "part": "part1_paris4",
+   "segment": "20230620230619",
+   "canvas": "20230620230619",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 22
+   },
+   "made_by": {
+    "legacy_unrecorded": 22
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 12,
+    "unread letter": 4,
+    "interline gap": 3,
+    "line": 3
+   },
+   "letters_with_class": 12,
+   "clean_letters_with_class": 10,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 3
+   },
+   "structure_boxes": {
+    "interline gap": 3,
+    "line": 3
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 16
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 1,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230701020044",
+   "part": "part1_paris4",
+   "segment": "20230701020044",
+   "canvas": "20230701020044",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 48
+   },
+   "made_by": {
+    "legacy_unrecorded": 48
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 35,
+    "unread letter": 8,
+    "interline gap": 5
+   },
+   "letters_with_class": 35,
+   "clean_letters_with_class": 35,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 5
+   },
+   "structure_boxes": {
+    "interline gap": 5
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 43
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230702185752",
+   "part": "part1_paris4",
+   "segment": "20230702185752",
+   "canvas": "20230702185752",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 7
+   },
+   "made_by": {
+    "legacy_unrecorded": 7
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 6,
+    "unread letter": 1
+   },
+   "letters_with_class": 6,
+   "clean_letters_with_class": 6,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 7
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230702185753",
+   "part": "part1_paris4",
+   "segment": "20230702185753",
+   "canvas": "20230702185753",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 302
+   },
+   "made_by": {
+    "legacy_unrecorded": 302
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 231,
+    "unread letter": 35,
+    "interline gap": 18,
+    "line": 18
+   },
+   "letters_with_class": 231,
+   "clean_letters_with_class": 221,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 18
+   },
+   "structure_boxes": {
+    "interline gap": 18,
+    "line": 18
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 255,
+    "inferred (no or sparse human ink label under the box)": 11
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230820203112",
+   "part": "part1_paris4",
+   "segment": "20230820203112",
+   "canvas": "20230820203112",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 15
+   },
+   "made_by": {
+    "legacy_unrecorded": 15
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "unread letter": 6,
+    "letter": 4,
+    "interline gap": 3,
+    "line": 2
+   },
+   "letters_with_class": 4,
+   "clean_letters_with_class": 3,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 3
+   },
+   "structure_boxes": {
+    "interline gap": 3,
+    "line": 2
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "inferred (no or sparse human ink label under the box)": 10
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 1,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230826170124",
+   "part": "part1_paris4",
+   "segment": "20230826170124",
+   "canvas": "20230826170124",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 3
+   },
+   "made_by": {
+    "legacy_unrecorded": 3
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "unread letter": 2,
+    "letter": 1
+   },
+   "letters_with_class": 1,
+   "clean_letters_with_class": 0,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 1
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 3
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 2,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230827161847",
+   "part": "part1_paris4",
+   "segment": "20230827161847",
+   "canvas": "20230827161847",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 48
+   },
+   "made_by": {
+    "legacy_unrecorded": 48
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 31,
+    "interline gap": 7,
+    "unread letter": 6,
+    "line": 4
+   },
+   "letters_with_class": 31,
+   "clean_letters_with_class": 31,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 7
+   },
+   "structure_boxes": {
+    "interline gap": 7,
+    "line": 4
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 37
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230901184804",
+   "part": "part1_paris4",
+   "segment": "20230901184804",
+   "canvas": "20230901184804",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 15
+   },
+   "made_by": {
+    "legacy_unrecorded": 15
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 15
+   },
+   "letters_with_class": 15,
+   "clean_letters_with_class": 15,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 15
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230902141231",
+   "part": "part1_paris4",
+   "segment": "20230902141231",
+   "canvas": "20230902141231",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 23
+   },
+   "made_by": {
+    "legacy_unrecorded": 23
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "unread letter": 13,
+    "interline gap": 5,
+    "line": 3,
+    "letter": 2
+   },
+   "letters_with_class": 2,
+   "clean_letters_with_class": 2,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 5
+   },
+   "structure_boxes": {
+    "interline gap": 5,
+    "line": 3
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "inferred (no or sparse human ink label under the box)": 13,
+    "ink-supported (human ink label)": 2
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230903193206",
+   "part": "part1_paris4",
+   "segment": "20230903193206",
+   "canvas": "20230903193206",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 20
+   },
+   "made_by": {
+    "legacy_unrecorded": 20
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 15,
+    "unread letter": 5
+   },
+   "letters_with_class": 15,
+   "clean_letters_with_class": 15,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 19,
+    "inferred (no or sparse human ink label under the box)": 1
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230904020426",
+   "part": "part1_paris4",
+   "segment": "20230904020426",
+   "canvas": "20230904020426",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 13
+   },
+   "made_by": {
+    "legacy_unrecorded": 13
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 8,
+    "unread letter": 3,
+    "line": 2
+   },
+   "letters_with_class": 8,
+   "clean_letters_with_class": 7,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {
+    "line": 2
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "inferred (no or sparse human ink label under the box)": 11
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230904135535",
+   "part": "part1_paris4",
+   "segment": "20230904135535",
+   "canvas": "20230904135535",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 16
+   },
+   "made_by": {
+    "legacy_unrecorded": 16
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 13,
+    "unread letter": 3
+   },
+   "letters_with_class": 13,
+   "clean_letters_with_class": 13,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "inferred (no or sparse human ink label under the box)": 15,
+    "ink-supported (human ink label)": 1
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230905134255",
+   "part": "part1_paris4",
+   "segment": "20230905134255",
+   "canvas": "20230905134255",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 17
+   },
+   "made_by": {
+    "legacy_unrecorded": 17
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 13,
+    "unread letter": 4
+   },
+   "letters_with_class": 13,
+   "clean_letters_with_class": 10,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 14,
+    "inferred (no or sparse human ink label under the box)": 3
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230909121925",
+   "part": "part1_paris4",
+   "segment": "20230909121925",
+   "canvas": "20230909121925",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 15
+   },
+   "made_by": {
+    "legacy_unrecorded": 15
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 15
+   },
+   "letters_with_class": 15,
+   "clean_letters_with_class": 15,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 15
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230925090314",
+   "part": "part1_paris4",
+   "segment": "20230925090314",
+   "canvas": "20230925090314",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 46
+   },
+   "made_by": {
+    "legacy_unrecorded": 46
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 41,
+    "line": 5
+   },
+   "letters_with_class": 41,
+   "clean_letters_with_class": 38,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {
+    "line": 5
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 41
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230926164631",
+   "part": "part1_paris4",
+   "segment": "20230926164631",
+   "canvas": "20230926164631",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 15
+   },
+   "made_by": {
+    "legacy_unrecorded": 15
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 14,
+    "unread letter": 1
+   },
+   "letters_with_class": 14,
+   "clean_letters_with_class": 14,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 15
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230929220924",
+   "part": "part1_paris4",
+   "segment": "20230929220924",
+   "canvas": "20230929220924",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 150
+   },
+   "made_by": {
+    "legacy_unrecorded": 150
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 117,
+    "unread letter": 13,
+    "line": 11,
+    "interline gap": 5,
+    "gutter": 2,
+    "column": 2
+   },
+   "letters_with_class": 117,
+   "clean_letters_with_class": 113,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 5,
+    "gutter": 2
+   },
+   "structure_boxes": {
+    "line": 11,
+    "interline gap": 5,
+    "gutter": 2,
+    "column": 2
+   },
+   "flags": {
+    "multiple_overlap": 1,
+    "provenance_uncertain": 2
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 130
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20230929220926",
+   "part": "part1_paris4",
+   "segment": "20230929220926",
+   "canvas": "20230929220926",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 327
+   },
+   "made_by": {
+    "legacy_unrecorded": 327
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 235,
+    "unread letter": 91,
+    "gutter": 1
+   },
+   "letters_with_class": 235,
+   "clean_letters_with_class": 227,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "gutter": 1
+   },
+   "structure_boxes": {
+    "gutter": 1
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 309,
+    "inferred (no or sparse human ink label under the box)": 17
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231001164029",
+   "part": "part1_paris4",
+   "segment": "20231001164029",
+   "canvas": "20231001164029",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 31
+   },
+   "made_by": {
+    "legacy_unrecorded": 31
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 31
+   },
+   "letters_with_class": 31,
+   "clean_letters_with_class": 30,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 31
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231004222109",
+   "part": "part1_paris4",
+   "segment": "20231004222109",
+   "canvas": "20231004222109",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 17
+   },
+   "made_by": {
+    "legacy_unrecorded": 17
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 10,
+    "unread letter": 7
+   },
+   "letters_with_class": 10,
+   "clean_letters_with_class": 7,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 14,
+    "inferred (no or sparse human ink label under the box)": 3
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231005123333",
+   "part": "part1_paris4",
+   "segment": "20231005123333",
+   "canvas": "20231005123333",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 65
+   },
+   "made_by": {
+    "legacy_unrecorded": 65
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 56,
+    "unread letter": 9
+   },
+   "letters_with_class": 56,
+   "clean_letters_with_class": 46,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 2,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "inferred (no or sparse human ink label under the box)": 65
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231005123336",
+   "part": "part1_paris4",
+   "segment": "20231005123336",
+   "canvas": "20231005123336",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 3
+   },
+   "made_by": {
+    "legacy_unrecorded": 3
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "gutter": 3
+   },
+   "letters_with_class": 0,
+   "clean_letters_with_class": 0,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "gutter": 3
+   },
+   "structure_boxes": {
+    "gutter": 3
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {},
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231007101615",
+   "part": "part1_paris4",
+   "segment": "20231007101615",
+   "canvas": "20231007101615",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 90
+   },
+   "made_by": {
+    "legacy_unrecorded": 90
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 61,
+    "unread letter": 17,
+    "interline gap": 6,
+    "line": 6
+   },
+   "letters_with_class": 61,
+   "clean_letters_with_class": 56,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 6
+   },
+   "structure_boxes": {
+    "interline gap": 6,
+    "line": 6
+   },
+   "flags": {
+    "multiple_overlap": 2,
+    "provenance_uncertain": 6
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 74,
+    "inferred (no or sparse human ink label under the box)": 4
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231007101619",
+   "part": "part1_paris4",
+   "segment": "20231007101619",
+   "canvas": "20231007101619",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 5
+   },
+   "made_by": {
+    "legacy_unrecorded": 5
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "gutter": 5
+   },
+   "letters_with_class": 0,
+   "clean_letters_with_class": 0,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "gutter": 5
+   },
+   "structure_boxes": {
+    "gutter": 5
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {},
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231012085431",
+   "part": "part1_paris4",
+   "segment": "20231012085431",
+   "canvas": "20231012085431",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 1
+   },
+   "made_by": {
+    "legacy_unrecorded": 1
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 1
+   },
+   "letters_with_class": 1,
+   "clean_letters_with_class": 1,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 1
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231012173610",
+   "part": "part1_paris4",
+   "segment": "20231012173610",
+   "canvas": "20231012173610",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 2
+   },
+   "made_by": {
+    "legacy_unrecorded": 2
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "gutter": 2
+   },
+   "letters_with_class": 0,
+   "clean_letters_with_class": 0,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "gutter": 2
+   },
+   "structure_boxes": {
+    "gutter": 2
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {},
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231012184420",
+   "part": "part1_paris4",
+   "segment": "20231012184420",
+   "canvas": "20231012184420",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 2
+   },
+   "made_by": {
+    "legacy_unrecorded": 2
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "gutter": 2
+   },
+   "letters_with_class": 0,
+   "clean_letters_with_class": 0,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "gutter": 2
+   },
+   "structure_boxes": {
+    "gutter": 2
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {},
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231012184421",
+   "part": "part1_paris4",
+   "segment": "20231012184421",
+   "canvas": "20231012184421",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 2
+   },
+   "made_by": {
+    "legacy_unrecorded": 2
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "gutter": 2
+   },
+   "letters_with_class": 0,
+   "clean_letters_with_class": 0,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "gutter": 2
+   },
+   "structure_boxes": {
+    "gutter": 2
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {},
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231012184423",
+   "part": "part1_paris4",
+   "segment": "20231012184423",
+   "canvas": "20231012184423",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 194
+   },
+   "made_by": {
+    "legacy_unrecorded": 194
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 141,
+    "line": 20,
+    "unread letter": 18,
+    "interline gap": 12,
+    "gutter": 2,
+    "column": 1
+   },
+   "letters_with_class": 141,
+   "clean_letters_with_class": 128,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 12,
+    "gutter": 2
+   },
+   "structure_boxes": {
+    "line": 20,
+    "interline gap": 12,
+    "gutter": 2,
+    "column": 1
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 11
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 155,
+    "inferred (no or sparse human ink label under the box)": 4
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231016151002",
+   "part": "part1_paris4",
+   "segment": "20231016151002",
+   "canvas": "20231016151002",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 82
+   },
+   "made_by": {
+    "legacy_unrecorded": 82
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 68,
+    "unread letter": 14
+   },
+   "letters_with_class": 68,
+   "clean_letters_with_class": 36,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 7,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "inferred (no or sparse human ink label under the box)": 52,
+    "ink-supported (human ink label)": 30
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231022170900",
+   "part": "part1_paris4",
+   "segment": "20231022170900",
+   "canvas": "20231022170900",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 26
+   },
+   "made_by": {
+    "legacy_unrecorded": 26
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 23,
+    "unread letter": 3
+   },
+   "letters_with_class": 23,
+   "clean_letters_with_class": 23,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "inferred (no or sparse human ink label under the box)": 26
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231022170901",
+   "part": "part1_paris4",
+   "segment": "20231022170901",
+   "canvas": "20231022170901",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 4
+   },
+   "made_by": {
+    "legacy_unrecorded": 4
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "gutter": 4
+   },
+   "letters_with_class": 0,
+   "clean_letters_with_class": 0,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "gutter": 4
+   },
+   "structure_boxes": {
+    "gutter": 4
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {},
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231031143850",
+   "part": "part1_paris4",
+   "segment": "20231031143850",
+   "canvas": "20231031143850",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 4
+   },
+   "made_by": {
+    "legacy_unrecorded": 4
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 3,
+    "unread letter": 1
+   },
+   "letters_with_class": 3,
+   "clean_letters_with_class": 3,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 4
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231106155350",
+   "part": "part1_paris4",
+   "segment": "20231106155350",
+   "canvas": "20231106155350",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 14
+   },
+   "made_by": {
+    "legacy_unrecorded": 14
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 12,
+    "unread letter": 2
+   },
+   "letters_with_class": 12,
+   "clean_letters_with_class": 12,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 14
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231106155351",
+   "part": "part1_paris4",
+   "segment": "20231106155351",
+   "canvas": "20231106155351",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 2
+   },
+   "made_by": {
+    "legacy_unrecorded": 2
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "gutter": 2
+   },
+   "letters_with_class": 0,
+   "clean_letters_with_class": 0,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "gutter": 2
+   },
+   "structure_boxes": {
+    "gutter": 2
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {},
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part1_paris4-20231221180251",
+   "part": "part1_paris4",
+   "segment": "20231221180251",
+   "canvas": "20231221180251",
+   "specimen": "PHerc. Paris 4 (Scroll 1)",
+   "scroll": "PHercParis4",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 184
+   },
+   "made_by": {
+    "legacy_unrecorded": 184
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 105,
+    "unread letter": 65,
+    "interline gap": 11,
+    "gutter": 2,
+    "column": 1
+   },
+   "letters_with_class": 105,
+   "clean_letters_with_class": 103,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "interline gap": 11,
+    "gutter": 2
+   },
+   "structure_boxes": {
+    "interline gap": 11,
+    "gutter": 2,
+    "column": 1
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 5
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 163,
+    "inferred (no or sparse human ink label under the box)": 7
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis4 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": 0,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": "curved footprint: surface points and normals of the segment's PPM inside each tightened letter box, band +-6 voxels (data/part1_paris4.surface.parquet)",
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part2_other_papyri-20240304161941",
+   "part": "part2_other_papyri",
+   "segment": "20240304161941",
+   "canvas": "20240304161941",
+   "specimen": "PHerc. 172 (Scroll 5)",
+   "scroll": "PHerc0172",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 1
+   },
+   "made_by": {
+    "legacy_unrecorded": 1
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "unread letter": 1
+   },
+   "letters_with_class": 0,
+   "clean_letters_with_class": 0,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 1
+   },
+   "boundary_basis": {
+    "inferred (no or sparse human ink label under the box)": 1
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHerc0172 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part2_other_papyri-20241028121111",
+   "part": "part2_other_papyri",
+   "segment": "20241028121111",
+   "canvas": "20241028121111",
+   "specimen": "PHerc. 172 (Scroll 5)",
+   "scroll": "PHerc0172",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 16
+   },
+   "made_by": {
+    "legacy_unrecorded": 16
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 14,
+    "unread letter": 2
+   },
+   "letters_with_class": 14,
+   "clean_letters_with_class": 13,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 1,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 15,
+    "inferred (no or sparse human ink label under the box)": 1
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHerc0172 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part2_other_papyri-20241030152031",
+   "part": "part2_other_papyri",
+   "segment": "20241030152031",
+   "canvas": "20241030152031",
+   "specimen": "PHerc. 172 (Scroll 5)",
+   "scroll": "PHerc0172",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 1
+   },
+   "made_by": {
+    "legacy_unrecorded": 1
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "gutter": 1
+   },
+   "letters_with_class": 0,
+   "clean_letters_with_class": 0,
+   "has_vouched_blank": true,
+   "vouched_blank_boxes": {
+    "gutter": 1
+   },
+   "structure_boxes": {
+    "gutter": 1
+   },
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {},
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHerc0172 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part2_other_papyri-20241108120732",
+   "part": "part2_other_papyri",
+   "segment": "20241108120732",
+   "canvas": "20241108120732",
+   "specimen": "PHerc. 172 (Scroll 5)",
+   "scroll": "PHerc0172",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 26
+   },
+   "made_by": {
+    "legacy_unrecorded": 26
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 21,
+    "unread letter": 5
+   },
+   "letters_with_class": 21,
+   "clean_letters_with_class": 21,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 26
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHerc0172 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part2_other_papyri-20241113090990",
+   "part": "part2_other_papyri",
+   "segment": "20241113090990",
+   "canvas": "20241113090990",
+   "specimen": "PHerc. 172 (Scroll 5)",
+   "scroll": "PHerc0172",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 10
+   },
+   "made_by": {
+    "legacy_unrecorded": 10
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 8,
+    "unread letter": 2
+   },
+   "letters_with_class": 8,
+   "clean_letters_with_class": 8,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "ink-supported (human ink label)": 10
+   },
+   "ink_label": "the human ink label painted on this segment in the project's labeller",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "which model maps, if any, were on screen while the ink label was painted is not recorded",
+   "prize_3d": false,
+   "prize_3d_reason": "PHerc0172 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part2_other_papyri-Frag1",
+   "part": "part2_other_papyri",
+   "segment": "Frag1",
+   "canvas": "Frag1",
+   "specimen": "Fragment 1 (PHerc. Paris 2 Fr 47)",
+   "scroll": "PHercParis2_Fr47",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 30
+   },
+   "made_by": {
+    "legacy_unrecorded": 30
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 26,
+    "unread letter": 4
+   },
+   "letters_with_class": 26,
+   "clean_letters_with_class": 26,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "inferred (no or sparse human ink label under the box)": 30
+   },
+   "ink_label": "the public Vesuvius Challenge ink label of the fragment, resampled to this canvas",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "not recorded for the public fragment labels",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis2_Fr47 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part2_other_papyri-Frag2",
+   "part": "part2_other_papyri",
+   "segment": "Frag2",
+   "canvas": "Frag2",
+   "specimen": "Fragment 2 (PHerc. Paris 2 Fr 143)",
+   "scroll": "PHercParis2_Fr143",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 97
+   },
+   "made_by": {
+    "legacy_unrecorded": 97
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 70,
+    "unread letter": 27
+   },
+   "letters_with_class": 70,
+   "clean_letters_with_class": 69,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "inferred (no or sparse human ink label under the box)": 97
+   },
+   "ink_label": "the public Vesuvius Challenge ink label of the fragment, resampled to this canvas",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "not recorded for the public fragment labels",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis2_Fr143 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  },
+  {
+   "id": "alpha-omega-part2_other_papyri-Frag3",
+   "part": "part2_other_papyri",
+   "segment": "Frag3",
+   "canvas": "Frag3",
+   "specimen": "Fragment 3 (PHerc. Paris 1 Fr 34)",
+   "scroll": "PHercParis1_Fr34",
+   "um_per_px": 7.909999847412109,
+   "annotator": "the Alpha-Omega annotator (one person, not a professional papyrologist)",
+   "tool": "the project's web labeller (rotated boxes on the segment's surface render and ink maps); template-search proposals approved and labelled there",
+   "categories": [
+    "annotator_box"
+   ],
+   "evidence_rows": {
+    "annotator_box": 20
+   },
+   "made_by": {
+    "legacy_unrecorded": 20
+   },
+   "made_by_inferred": {},
+   "rows": {
+    "letter": 14,
+    "unread letter": 6
+   },
+   "letters_with_class": 14,
+   "clean_letters_with_class": 14,
+   "has_vouched_blank": false,
+   "vouched_blank_boxes": {},
+   "structure_boxes": {},
+   "flags": {
+    "multiple_overlap": 0,
+    "provenance_uncertain": 0
+   },
+   "boundary_basis": {
+    "inferred (no or sparse human ink label under the box)": 20
+   },
+   "ink_label": "the public Vesuvius Challenge ink label of the fragment, resampled to this canvas",
+   "ink_label_models": [],
+   "ink_label_models_complete": false,
+   "ink_label_models_note": "not recorded for the public fragment labels",
+   "prize_3d": false,
+   "prize_3d_reason": "PHercParis1_Fr34 is not a 3-D Ink Detection Prize scroll (HercuLabels 2027.01.01.1 grand_prize_scrolls)",
+   "reserved_model": "not applicable",
+   "fold": null,
+   "fold_role": "segment-level cross-validation fold (all boxes of a segment share it)",
+   "box3d": null,
+   "licence_spdx": "CC-BY-NC-4.0",
+   "licence_notes": "data CC BY-NC 4.0 (as the Vesuvius Challenge scans and segments); code MIT",
+   "version": "2027.01.01.1"
+  }
+ ]
+}
