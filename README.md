@@ -20,16 +20,16 @@
 
 ## What it is
 
-2,207 hand-drawn boxes on public Vesuvius Challenge segments of PHerc. Paris 4 (Scroll 1), the three Paris fragments and PHerc. 172 (Scroll 5): **1,490 read Greek letters, 583 letters present but unread, and 134 gaps between lines and gutters between columns.** Letter boxes are tightened to the ink, and 1,805 Scroll 1 boxes also sit as oriented 3-D boxes in the CT.
+2,175 hand-drawn boxes on public Vesuvius Challenge segments of PHerc. Paris 4 (Scroll 1), the three Paris fragments and PHerc. 172 (Scroll 5): **1,463 read Greek letters, 578 letters present but unread, and 134 gaps between lines and gutters between columns.** Letter boxes are tightened to the ink, and 1,631 Scroll 1 boxes also sit as oriented 3-D boxes in the CT.
 
 | | Segments | Read letters | Unread letters | Line / column gaps |
 |---|---:|---:|---:|---:|
-| PHerc. Paris 4 (Scroll 1) | 51 | 1,378 | 495 | 133 |
+| PHerc. Paris 4 (Scroll 1) | 51 | 1,351 | 490 | 133 |
 | Fragments 1-3, PHerc. 172 (Scroll 5) | 8 | 112 | 88 | 1 |
 
 ## What it gives you
 
-The same boxes as parquet (`data/`), jsonl / csv, COCO JSON (`boxes.coco.json`, rotated boxes in `rbox`) and the HercuLabels letter schema (`letters.herculabels.parquet`). Coordinates are in each segment's own pixel grid, the grid of its tifxyz mesh, renders and ink labels, with `um_per_px` on every row; Scroll 1 boxes add a 3-D box in CT voxels (`box3d_*`).
+The same boxes as parquet (`data/`), jsonl / csv, COCO JSON (`boxes.coco.json`, rotated boxes in `rbox`) and the HercuLabels letter schema (`letters.herculabels.parquet`). Coordinates are in each segment's own pixel grid, the grid of its tifxyz mesh, renders and ink labels, with `um_per_px` on every row; Scroll 1 boxes add a 3-D box in CT voxels (`box3d_*`). Every box is human-drawn, and no two letter boxes overlap by more than half; detector proposals and duplicates are kept apart in `proposals.jsonl` and `duplicates.jsonl`.
 
 ```python
 import pandas as pd
