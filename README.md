@@ -1,18 +1,12 @@
 # From Alpha to Omega: Letter Boxes for PHerc. Paris 4
 
 ![Seven lines of PHerc. Paris 4 with every letter boxed](docs/img/paris4_20231221180251.jpg)
-*PHerc. Paris 4, segment 20231221180251: 118 boxes over seven lines. Yellow: letter boxes with a letter class assigned (shown above the box). Blue: letter boxes with no letter class assigned. Green: gaps between lines. Red: the human ink label, on the segment's surface render.*
+*PHerc. Paris 4, segment 20231221180251: 118 boxes over seven lines. Yellow: letter boxes with a letter class assigned (shown above the box). Blue: letter boxes with no letter class assigned. Green: gaps between lines. Orange pane: the column; magenta: the gutter. This segment has no line boxes in the release yet. Red: the human ink label, on the segment's surface render.*
 
 > This is an initial release. It does not constitute an exhaustive labeling of the segments involved, for multiple reasons: we cannot see letters where ink detection is too weak, we cannot identify letters decisively where the ink is too ambiguous, and not all legible ink has been labeled yet; updates to ink labels and machine predictions may also reveal additional letters not yet covered. There may be errors, such as wrong letter assignments, occasional stray or erroneous annotations, or improper letter isolation. Line and other structural annotations are not exhaustive either, even where letter boxes are present. Nothing in the dataset is advanced as a papyrological or expert reading, and community contributions, expansions and corrections are welcome.
 
-![A fully boxed passage at the edge of the papyrus](docs/img/paris4_20230827161847.jpg)
-*Segment 20230827161847 (turned upright): every letter of the passage boxed, up to the edge of the papyrus.*
-
-![Line, interline, column and gutter boxes on PHerc. Paris 4](docs/img/paris4_structure_20231012184423.jpg)
-*The page structure on segment 20231012184423 (six fully boxed lines), as drawn in the labeller: text lines (blue), gaps between lines (green), columns (orange) and the gutter between columns (magenta), with the letter boxes (yellow) on top and the surface render beneath.*
-
-![Fragment 2 with letter boxes](docs/img/fragment2.jpg)
-*Fragment 2 (PHerc. Paris 2 Fr 143): 47 boxes on the fragment's surface render, with the public ink label in red.*
+![Lines, interlines and letter boxes on PHerc. Paris 4](docs/img/paris4_structure_20231012184423.jpg)
+*Segment 20231012184423: three text lines with their line boxes (blue panes), the gaps between lines (green) and the letter boxes (yellow: class assigned; blue: unassigned), on the segment's surface render with the human ink label in red.*
 
 ## What it is
 
