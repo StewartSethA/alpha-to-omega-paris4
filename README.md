@@ -1,19 +1,19 @@
 # From Alpha to Omega: Letter Boxes for PHerc. Paris 4
 
-![Letter boxes with their Greek readings on PHerc. Paris 4](docs/img/paris4_20231012184423_a.jpg)
-*PHerc. Paris 4, segment 20231012184423. Yellow: letter boxes with the letter read. Blue: letters that are present but unread. Green: gaps between lines. Red: the human ink label, on the segment's surface render.*
+![Four lines of PHerc. Paris 4 with every letter boxed](docs/img/paris4_20230929220926_a.jpg)
+*PHerc. Paris 4, segment 20230929220926: 58 boxes over four lines. Yellow: letter boxes with the letter read. Blue: letters present but unread. Red: the human ink label (no surface render exists under this part of the segment).*
 
-![Three lines of PHerc. Paris 4 text with letter boxes](docs/img/paris4_20231012184423_b.jpg)
-*Same segment, lower in the column: three lines, each letter boxed and read.*
+![Four lines of PHerc. Paris 4 with every letter boxed, over the surface render](docs/img/paris4_20231221180251_a.jpg)
+*Segment 20231221180251: 54 boxes, every letter of the four lines boxed; green boxes mark the gaps between lines. Red human ink label on the segment's surface render.*
 
-![A column edge of PHerc. Paris 4 with letter boxes](docs/img/paris4_20230827161847.jpg)
-*Segment 20230827161847, at the edge of the papyrus (turned upright for reading).*
+![Another full passage of segment 20230929220926](docs/img/paris4_20230929220926_b.jpg)
+*Segment 20230929220926, further along: 56 boxes.*
 
-![Two lines of PHerc. Paris 4 with rotated letter boxes](docs/img/paris4_20230925090314.jpg)
-*Segment 20230925090314. The boxes follow the slope of the writing.*
+![Another full passage of segment 20231221180251](docs/img/paris4_20231221180251_b.jpg)
+*Segment 20231221180251, lower in the column: 55 boxes.*
 
 ![Fragment 2 with letter boxes](docs/img/fragment2.jpg)
-*Fragment 2 (PHerc. Paris 2 Fr 143), with the public ink label in red: read letters in yellow, unread letters in blue.*
+*Fragment 2 (PHerc. Paris 2 Fr 143): 47 boxes, with the public ink label in red.*
 
 ![One example of each Greek letter](docs/img/alphabet.jpg)
 *One boxed example of each letter, taken from the set and turned upright. Ξ has no clean example yet.*
