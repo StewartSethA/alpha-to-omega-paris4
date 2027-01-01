@@ -1,35 +1,29 @@
 # From Alpha to Omega: Letter Boxes for PHerc. Paris 4
 
-![Four lines of PHerc. Paris 4 with every letter boxed](docs/img/paris4_20230929220926_a.jpg)
-*PHerc. Paris 4, segment 20230929220926: 58 boxes over four lines. Yellow: letter boxes with the letter read. Blue: letters present but unread. Red: the human ink label (no surface render exists under this part of the segment).*
+![Seven lines of PHerc. Paris 4 with every letter boxed](docs/img/paris4_20231221180251.jpg)
+*PHerc. Paris 4, segment 20231221180251: 118 boxes over seven lines. Yellow: letters read, with the reading. Blue: letters present but unread. Green: gaps between lines. Red: the human ink label, on the segment's surface render.*
 
-![Four lines of PHerc. Paris 4 with every letter boxed, over the surface render](docs/img/paris4_20231221180251_a.jpg)
-*Segment 20231221180251: 54 boxes, every letter of the four lines boxed; green boxes mark the gaps between lines. Red human ink label on the segment's surface render.*
+![A fully boxed passage at the edge of the papyrus](docs/img/paris4_20230827161847.jpg)
+*Segment 20230827161847 (turned upright): every letter of the passage boxed, up to the edge of the papyrus.*
 
-![Another full passage of segment 20230929220926](docs/img/paris4_20230929220926_b.jpg)
-*Segment 20230929220926, further along: 56 boxes.*
-
-![Another full passage of segment 20231221180251](docs/img/paris4_20231221180251_b.jpg)
-*Segment 20231221180251, lower in the column: 55 boxes.*
+![Line, interline, column and gutter boxes on PHerc. Paris 4](docs/img/paris4_structure_20231012184423.jpg)
+*The page structure on segment 20231012184423, as drawn in the labeller: text lines (blue), gaps between lines (green), columns (orange) and the gutter between columns (magenta), with the letter boxes (yellow) on top and the surface render beneath.*
 
 ![Fragment 2 with letter boxes](docs/img/fragment2.jpg)
-*Fragment 2 (PHerc. Paris 2 Fr 143): 47 boxes, with the public ink label in red.*
-
-![One example of each Greek letter](docs/img/alphabet.jpg)
-*One boxed example of each letter, taken from the set and turned upright. Ξ has no clean example yet.*
+*Fragment 2 (PHerc. Paris 2 Fr 143): 47 boxes on the fragment's surface render, with the public ink label in red.*
 
 ## What it is
 
-2,175 hand-drawn boxes on public Vesuvius Challenge segments of PHerc. Paris 4 (Scroll 1), the three Paris fragments and PHerc. 172 (Scroll 5): **1,463 read Greek letters, 578 letters present but unread, and 134 gaps between lines and gutters between columns.** Letter boxes are tightened to the ink, and 1,631 Scroll 1 boxes also sit as oriented 3-D boxes in the CT.
+**2,041 hand-drawn letter boxes, of which 1,463 are read and 578 unread**, on public Vesuvius Challenge segments of PHerc. Paris 4 (Scroll 1), the three Paris fragments and PHerc. 172 (Scroll 5), plus **133 structure boxes** (104 gaps between lines, 29 gutters between columns). Letter boxes are tightened to the ink, and 1,631 Scroll 1 boxes also sit as oriented 3-D boxes in the CT.
 
-| | Segments | Read letters | Unread letters | Line / column gaps |
-|---|---:|---:|---:|---:|
-| PHerc. Paris 4 (Scroll 1) | 51 | 1,351 | 490 | 133 |
-| Fragments 1-3, PHerc. 172 (Scroll 5) | 8 | 112 | 88 | 1 |
+| | Segments | Letter boxes | read | unread | Structure boxes |
+|---|---:|---:|---:|---:|---:|
+| PHerc. Paris 4 (Scroll 1) | 51 | 1,841 | 1,351 | 490 | 132 |
+| Fragments 1-3, PHerc. 172 (Scroll 5) | 8 | 200 | 112 | 88 | 1 |
 
 ## What it gives you
 
-The same boxes as parquet (`data/`), jsonl / csv, COCO JSON (`boxes.coco.json`, rotated boxes in `rbox`) and the HercuLabels letter schema (`letters.herculabels.parquet`). Coordinates are in each segment's own pixel grid, the grid of its tifxyz mesh, renders and ink labels, with `um_per_px` on every row; Scroll 1 boxes add a 3-D box in CT voxels (`box3d_*`). Every box is human-drawn, and no two letter boxes overlap by more than half; detector proposals and duplicates are kept apart in `proposals.jsonl` and `duplicates.jsonl`.
+The same boxes as parquet (`data/`), jsonl / csv, COCO JSON (`boxes.coco.json`, rotated boxes in `rbox`) and the HercuLabels letter schema (`letters.herculabels.parquet`). Coordinates are in each segment's own pixel grid, the grid of its tifxyz mesh, renders and ink labels, with `um_per_px` on every row; Scroll 1 boxes add a 3-D box in CT voxels (`box3d_*`). Every box is human-drawn, and no two letter boxes overlap by more than half; detector proposals, duplicates and boxes that do not fit their class are kept apart in `proposals.jsonl`, `duplicates.jsonl` and `rejected.jsonl`.
 
 ```python
 import pandas as pd

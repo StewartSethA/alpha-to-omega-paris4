@@ -1,15 +1,15 @@
 {
  "part1_paris4": {
-  "boxes": 1974,
+  "boxes": 1973,
   "segments": 51,
   "by_kind": {
    "letter": 1351,
    "unread letter": 490,
    "interline gap": 104,
-   "gutter": 29
+   "gutter": 28
   },
   "letters_read": 1351,
-  "letters_read_clean": 1285,
+  "letters_read_clean": 1275,
   "with_box3d": 1631,
   "tighten": {
    "tightened": 1444,
@@ -31,27 +31,27 @@
    "structural": 133
   },
   "clean_read_by_letter": {
-   "Ι": 191,
+   "Ι": 189,
    "Ο": 185,
-   "Λ": 135,
+   "Λ": 132,
    "Τ": 100,
-   "Ν": 92,
+   "Ν": 91,
    "Π": 90,
    "Α": 86,
-   "Ρ": 65,
+   "Ρ": 64,
    "Ε": 62,
    "Υ": 47,
    "Κ": 41,
-   "Η": 35,
+   "Η": 34,
    "Ω": 33,
-   "Σ": 31,
+   "Σ": 30,
    "Θ": 25,
    "Γ": 23,
    "Δ": 11,
    "Μ": 10,
    "Χ": 7,
-   "Φ": 6,
    "Ψ": 5,
+   "Φ": 5,
    "Β": 3,
    "Ζ": 2
   },
@@ -86,7 +86,7 @@
    "gutter": 1
   },
   "letters_read": 112,
-  "letters_read_clean": 112,
+  "letters_read_clean": 110,
   "with_box3d": 0,
   "tighten": {
    "not tightened: no ink support": 149,
@@ -108,13 +108,13 @@
   "clean_read_by_letter": {
    "Ι": 15,
    "Α": 12,
-   "Τ": 8,
    "Κ": 8,
+   "Τ": 7,
    "Ν": 7,
    "Η": 7,
-   "Λ": 6,
    "Σ": 6,
    "Μ": 5,
+   "Λ": 5,
    "Δ": 5,
    "Β": 4,
    "Ω": 4,
