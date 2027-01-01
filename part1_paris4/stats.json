@@ -1,0 +1,55 @@
+{
+ "boxes": 2006,
+ "by_kind": {
+  "letter": 1378,
+  "interline gap": 104,
+  "unread letter": 495,
+  "gutter": 29
+ },
+ "by_specimen": {
+  "PHerc. Paris 4 (Scroll 1)": 2006
+ },
+ "segments": 51,
+ "letters_read": 1378,
+ "letters_read_clean": 1332,
+ "with_box3d": 1805,
+ "flagged_any": 1255,
+ "flags": {
+  "angle_vs_line": 169,
+  "off_baseline": 1053,
+  "aspect": 140,
+  "height_vs_line": 79,
+  "overlap": 114,
+  "too_large": 164,
+  "too_small": 7,
+  "duplicate": 68,
+  "class_aspect_outlier": 6
+ },
+ "clean_read_by_letter": {
+  "Α": 95,
+  "Β": 3,
+  "Γ": 24,
+  "Δ": 12,
+  "Ε": 64,
+  "Ζ": 2,
+  "Η": 38,
+  "Θ": 27,
+  "Ι": 197,
+  "Κ": 42,
+  "Λ": 141,
+  "Μ": 10,
+  "Ν": 95,
+  "Ξ": 0,
+  "Ο": 189,
+  "Π": 91,
+  "Ρ": 67,
+  "Σ": 31,
+  "Τ": 104,
+  "Υ": 48,
+  "Φ": 6,
+  "Χ": 8,
+  "Ψ": 5,
+  "Ω": 33
+ },
+ "letters_with_50_clean": 9
+}

@@ -1,0 +1,54 @@
+{
+ "boxes": 201,
+ "by_kind": {
+  "unread letter": 88,
+  "letter": 112,
+  "gutter": 1
+ },
+ "by_specimen": {
+  "Fragment 1 (PHerc. Paris 2 Fr 47)": 30,
+  "Fragment 2 (PHerc. Paris 2 Fr 143)": 97,
+  "Fragment 3 (PHerc. Paris 1 Fr 34)": 20,
+  "PHerc. 172 (Scroll 5)": 54
+ },
+ "segments": 8,
+ "letters_read": 112,
+ "letters_read_clean": 112,
+ "with_box3d": 0,
+ "flagged_any": 13,
+ "flags": {
+  "off_baseline": 5,
+  "aspect": 4,
+  "angle_vs_line": 3,
+  "height_vs_line": 1,
+  "too_large": 2,
+  "class_aspect_outlier": 1
+ },
+ "clean_read_by_letter": {
+  "Α": 12,
+  "Β": 4,
+  "Γ": 2,
+  "Δ": 5,
+  "Ε": 4,
+  "Ζ": 0,
+  "Η": 7,
+  "Θ": 0,
+  "Ι": 15,
+  "Κ": 8,
+  "Λ": 6,
+  "Μ": 5,
+  "Ν": 7,
+  "Ξ": 1,
+  "Ο": 3,
+  "Π": 3,
+  "Ρ": 3,
+  "Σ": 6,
+  "Τ": 8,
+  "Υ": 4,
+  "Φ": 1,
+  "Χ": 4,
+  "Ψ": 0,
+  "Ω": 4
+ },
+ "letters_with_50_clean": 0
+}

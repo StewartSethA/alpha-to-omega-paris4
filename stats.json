@@ -1,0 +1,150 @@
+{
+ "part1_paris4": {
+  "boxes": 2006,
+  "segments": 51,
+  "by_kind": {
+   "letter": 1378,
+   "interline gap": 104,
+   "unread letter": 495,
+   "gutter": 29
+  },
+  "letters_read": 1378,
+  "letters_read_clean": 1332,
+  "with_box3d": 1805,
+  "tighten": {
+   "tightened": 1498,
+   "not tightened: no ink support": 205,
+   "already tight: unchanged": 170
+  },
+  "vetting": {
+   "review_reading": 236,
+   "low_ink": 221,
+   "ink_outside": 165,
+   "no_map": 111,
+   "off_map": 3
+  },
+  "boundary_basis": {
+   "ink-supported (human ink label)": 1668,
+   "structural": 133,
+   "inferred (no or sparse human ink label under the box)": 205
+  },
+  "clean_read_by_letter": {
+   "Α": 95,
+   "Β": 3,
+   "Γ": 24,
+   "Δ": 12,
+   "Ε": 64,
+   "Ζ": 2,
+   "Η": 38,
+   "Θ": 27,
+   "Ι": 197,
+   "Κ": 42,
+   "Λ": 141,
+   "Μ": 10,
+   "Ν": 95,
+   "Ο": 189,
+   "Π": 91,
+   "Ρ": 67,
+   "Σ": 31,
+   "Τ": 104,
+   "Υ": 48,
+   "Φ": 6,
+   "Χ": 8,
+   "Ψ": 5,
+   "Ω": 33
+  },
+  "letters_with_50_clean": 9,
+  "reader_review": {
+   "read_checked_train": 1019,
+   "review_reading_train": 149,
+   "read_checked_test": 271,
+   "review_reading_test": 87
+  },
+  "median_height_mm": {
+   "PHerc. Paris 4 (Scroll 1)": {
+    "before": 4.21,
+    "after": 3.7,
+    "n": 1668
+   }
+  },
+  "herculabels_check": {
+   "check_problems": 0,
+   "first_problems": [],
+   "query_letters_rows": 1873,
+   "query_letters_error": null,
+   "rows": 1873
+  }
+ },
+ "part2_other_papyri": {
+  "boxes": 201,
+  "segments": 8,
+  "by_kind": {
+   "unread letter": 88,
+   "letter": 112,
+   "gutter": 1
+  },
+  "letters_read": 112,
+  "letters_read_clean": 112,
+  "with_box3d": 0,
+  "tighten": {
+   "not tightened: no ink support": 149,
+   "tightened": 48,
+   "already tight: unchanged": 3
+  },
+  "vetting": {
+   "no_map": 148,
+   "low_ink": 2,
+   "ink_outside": 2,
+   "review_reading": 2
+  },
+  "boundary_basis": {
+   "inferred (no or sparse human ink label under the box)": 149,
+   "ink-supported (human ink label)": 51,
+   "structural": 1
+  },
+  "clean_read_by_letter": {
+   "Α": 12,
+   "Β": 4,
+   "Γ": 2,
+   "Δ": 5,
+   "Ε": 4,
+   "Η": 7,
+   "Ι": 15,
+   "Κ": 8,
+   "Λ": 6,
+   "Μ": 5,
+   "Ν": 7,
+   "Ξ": 1,
+   "Ο": 3,
+   "Π": 3,
+   "Ρ": 3,
+   "Σ": 6,
+   "Τ": 8,
+   "Υ": 4,
+   "Φ": 1,
+   "Χ": 4,
+   "Ω": 4
+  },
+  "letters_with_50_clean": 0,
+  "reader_review": {
+   "read_checked_train": 41,
+   "review_reading_train": 2,
+   "read_checked_test": 0,
+   "review_reading_test": 0
+  },
+  "median_height_mm": {
+   "PHerc. 172 (Scroll 5)": {
+    "before": 3.83,
+    "after": 3.38,
+    "n": 51
+   }
+  },
+  "herculabels_check": {
+   "check_problems": 0,
+   "first_problems": [],
+   "query_letters_rows": 200,
+   "query_letters_error": null,
+   "rows": 200
+  }
+ }
+}
