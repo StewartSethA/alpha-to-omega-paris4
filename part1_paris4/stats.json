@@ -1,10 +1,12 @@
 {
- "boxes": 1973,
+ "boxes": 2066,
  "by_kind": {
   "letter": 1351,
   "unread letter": 490,
   "interline gap": 104,
-  "gutter": 28
+  "line": 89,
+  "gutter": 28,
+  "column": 4
  },
  "by_specimen": {
   "PHerc. Paris 4 (Scroll 1)": 2006
@@ -25,7 +27,8 @@
   "overlap_review": 46,
   "shape_misfit": 20,
   "too_small": 7,
-  "class_aspect_outlier": 6
+  "class_aspect_outlier": 6,
+  "no_letter_inside": 1
  },
  "clean_read_by_letter": {
   "Ι": 189,

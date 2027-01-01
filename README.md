@@ -3,7 +3,7 @@
 ![Seven lines of PHerc. Paris 4 with every letter boxed](docs/img/paris4_20231221180251.jpg)
 *PHerc. Paris 4, segment 20231221180251: 118 boxes over seven lines. Yellow: letter boxes with a letter class assigned (shown above the box). Blue: letter boxes with no letter class assigned. Green: gaps between lines. Red: the human ink label, on the segment's surface render.*
 
-> This is an initial release. It does not constitute an exhaustive labeling of the segments involved, for multiple reasons: we cannot see letters where ink detection is too weak, we cannot identify letters decisively where the ink is too ambiguous, and not all legible ink has been labeled yet; updates to ink labels and machine predictions may also reveal additional letters not yet covered. There may be errors, such as incorrect assignments of letters. Nothing in the dataset is advanced as a papyrological or expert reading, and community contributions, expansions and corrections are welcome.
+> This is an initial release. It does not constitute an exhaustive labeling of the segments involved, for multiple reasons: we cannot see letters where ink detection is too weak, we cannot identify letters decisively where the ink is too ambiguous, and not all legible ink has been labeled yet; updates to ink labels and machine predictions may also reveal additional letters not yet covered. There may be errors, such as wrong letter assignments, occasional stray or erroneous annotations, or improper letter isolation. Line and other structural annotations are not exhaustive either, even where letter boxes are present. Nothing in the dataset is advanced as a papyrological or expert reading, and community contributions, expansions and corrections are welcome.
 
 ![A fully boxed passage at the edge of the papyrus](docs/img/paris4_20230827161847.jpg)
 *Segment 20230827161847 (turned upright): every letter of the passage boxed, up to the edge of the papyrus.*
@@ -16,16 +16,16 @@
 
 ## What it is
 
-**2,041 hand-drawn letter boxes: 1,463 with a letter class assigned, 578 unassigned**, on public Vesuvius Challenge segments of PHerc. Paris 4 (Scroll 1), the three Paris fragments and PHerc. 172 (Scroll 5), plus **133 structure boxes** (104 gaps between lines, 29 gutters between columns). Letter boxes are tightened to the ink, and 1,631 Scroll 1 boxes also sit as oriented 3-D boxes in the CT.
+**2,041 hand-drawn letter boxes: 1,463 with a letter class assigned, 578 unassigned**, on public Vesuvius Challenge segments of PHerc. Paris 4 (Scroll 1), the three Paris fragments and PHerc. 172 (Scroll 5), plus **226 structure boxes**: 89 lines, 104 interlines, 4 columns and 29 gutters. Structure boxes are useful as negative-ink regions when masked by positive ink labels, since not every region is truly rectangular, given the irregularity of some textual structures and line wander. Letter boxes are tightened to the ink, and 1,631 Scroll 1 boxes also sit as oriented 3-D boxes in the CT.
 
 | | Segments | Letter boxes | class assigned | unassigned | Structure boxes |
 |---|---:|---:|---:|---:|---:|
-| PHerc. Paris 4 (Scroll 1) | 51 | 1,841 | 1,351 | 490 | 132 |
+| PHerc. Paris 4 (Scroll 1) | 51 | 1,841 | 1,351 | 490 | 225 |
 | Fragments 1-3, PHerc. 172 (Scroll 5) | 8 | 200 | 112 | 88 | 1 |
 
 ## What it gives you
 
-The same boxes as parquet (`data/`), jsonl / csv, COCO JSON (`boxes.coco.json`, rotated boxes in `rbox`) and the HercuLabels letter schema (`letters.herculabels.parquet`). In the files, `kind` is `letter` (letter class assigned, in `reading`) or `unread letter` (letter class unassigned); the names are kept so existing loaders work. Coordinates are in each segment's own pixel grid, the grid of its tifxyz mesh, renders and ink labels, with `um_per_px` on every row; Scroll 1 boxes add a 3-D box in CT voxels (`box3d_*`). Every box is human-drawn, and no two letter boxes overlap by more than half; detector proposals, duplicates and boxes that do not fit their class are kept apart in `proposals.jsonl`, `duplicates.jsonl` and `rejected.jsonl`.
+The same boxes as parquet (`data/`), jsonl / csv, COCO JSON (`boxes.coco.json`, rotated boxes in `rbox`) and the HercuLabels letter schema (`letters.herculabels.parquet`). In the files, `kind` is `letter` (letter class assigned, in `reading`) or `unread letter` (letter class unassigned), or one of `line`, `interline gap`, `column`, `gutter`; the names are kept so existing loaders work. Coordinates are in each segment's own pixel grid, the grid of its tifxyz mesh, renders and ink labels, with `um_per_px` on every row; Scroll 1 boxes add a 3-D box in CT voxels (`box3d_*`). Every box is human-drawn, and no two letter boxes overlap by more than half; detector proposals, duplicates and boxes that do not fit their class are kept apart in `proposals.jsonl`, `duplicates.jsonl` and `rejected.jsonl`.
 
 ```python
 import pandas as pd

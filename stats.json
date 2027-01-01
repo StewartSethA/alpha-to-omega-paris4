@@ -1,12 +1,14 @@
 {
  "part1_paris4": {
-  "boxes": 1973,
+  "boxes": 2066,
   "segments": 51,
   "by_kind": {
    "letter": 1351,
    "unread letter": 490,
    "interline gap": 104,
-   "gutter": 28
+   "line": 89,
+   "gutter": 28,
+   "column": 4
   },
   "letters_read": 1351,
   "letters_read_clean": 1275,
