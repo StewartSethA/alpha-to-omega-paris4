@@ -10,12 +10,14 @@
 
 ## What it is
 
-**2,033 letter boxes placed by a person in the labelling tool: 1,589 with a letter class assigned, 444 unassigned**, on public Vesuvius Challenge segments of PHerc. Paris 4 (Scroll 1), the three Paris fragments and PHerc. 172 (Scroll 5), plus **226 structure boxes**: 89 lines, 104 interlines, 4 columns and 29 gutters. Structure boxes are useful as negative-ink regions when masked by positive ink labels, since not every region is truly rectangular, given the irregularity of some textual structures and line wander. Letter boxes are tightened to the ink, and 1,604 Scroll 1 boxes also sit as oriented 3-D boxes in the CT.
+**2,033 letter boxes placed by a person in the labelling tool: 1,589 (78 %) with a letter class assigned, 444 unassigned**, on public Vesuvius Challenge segments of PHerc. Paris 4 (Scroll 1), the three Paris fragments and PHerc. 172 (Scroll 5), plus **226 structure boxes**: 89 lines, 104 interlines, 4 columns and 29 gutters. Structure boxes are useful as negative-ink regions when masked by positive ink labels, since not every region is truly rectangular, given the irregularity of some textual structures and line wander. Letter boxes are tightened to the ink, and 1,604 Scroll 1 boxes also sit as oriented 3-D boxes in the CT.
 
 | | Segments | Letter boxes | class assigned | unassigned | Structure boxes |
 |---|---:|---:|---:|---:|---:|
 | PHerc. Paris 4 (Scroll 1) | 51 | 1,833 | 1,436 | 397 | 225 |
 | Fragments 1-3, PHerc. 172 (Scroll 5) | 8 | 200 | 153 | 47 | 1 |
+
+The first public letter boxes on PHerc. Paris 4 and the Paris fragments (HercuLabels 2027.01.01.1 has none there). On PHerc. 172 they add to HercuLabels' 1,038 named letters, which lie on a different unwrapped surface (max-unroll-20261230-vctomo) than the five 2024 segments used here; whether any coincide in the CT is not yet checked.
 
 ## What it gives you
 
